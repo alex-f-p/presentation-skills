@@ -1,5 +1,5 @@
 interface:
   display_name: "Grill a presentation"
-  short_description: "Challenge presentation choices before creation"
+  short_description: "Stress-test presentation choices through an explicit interview"
 policy:
   allow_implicit_invocation: false
